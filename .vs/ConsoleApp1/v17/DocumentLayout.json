@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ikinci Novbe\\Desktop\\Abstraction\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB39D79-B369-4C0A-8B7E-D27E8293C2BB}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\ikinci novbe\\desktop\\abstraction\\consoleapp1\\consoleapp1\\fries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDB39D79-B369-4C0A-8B7E-D27E8293C2BB}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\fries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB39D79-B369-4C0A-8B7E-D27E8293C2BB}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\ikinci novbe\\desktop\\abstraction\\consoleapp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDB39D79-B369-4C0A-8B7E-D27E8293C2BB}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB39D79-B369-4C0A-8B7E-D27E8293C2BB}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\ikinci novbe\\desktop\\abstraction\\consoleapp1\\consoleapp1\\pizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDB39D79-B369-4C0A-8B7E-D27E8293C2BB}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\pizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB39D79-B369-4C0A-8B7E-D27E8293C2BB}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\ikinci novbe\\desktop\\abstraction\\consoleapp1\\consoleapp1\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDB39D79-B369-4C0A-8B7E-D27E8293C2BB}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Fries.cs",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\Desktop\\Abstraction\\ConsoleApp1\\ConsoleApp1\\Fries.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Fries.cs",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\Desktop\\Abstraction\\ConsoleApp1\\ConsoleApp1\\Fries.cs",
+              "RelativeToolTip": "ConsoleApp1\\Fries.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T07:27:49.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pizza.cs",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\Desktop\\Abstraction\\ConsoleApp1\\ConsoleApp1\\Pizza.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Pizza.cs",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\Desktop\\Abstraction\\ConsoleApp1\\ConsoleApp1\\Pizza.cs",
+              "RelativeToolTip": "ConsoleApp1\\Pizza.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T07:22:04.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Food.cs",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\Desktop\\Abstraction\\ConsoleApp1\\ConsoleApp1\\Food.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Food.cs",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\Desktop\\Abstraction\\ConsoleApp1\\ConsoleApp1\\Food.cs",
+              "RelativeToolTip": "ConsoleApp1\\Food.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T07:07:42.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\Desktop\\Abstraction\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\Desktop\\Abstraction\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T07:06:07.927Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
